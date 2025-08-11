@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="output.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-gray-950 text-white">
+
+  <!-- Navbar -->
+  <header class="fixed w-full z-50 bg-gray-900/70 backdrop-blur-lg shadow-lg">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold tracking-wide">My Portfolio</h1>
+      <nav>
+        <ul class="flex gap-8">
+          <li><a href="#about" class="hover:text-cyan-400 transition">About</a></li>
+          <li><a href="#projects" class="hover:text-cyan-400 transition">Projects</a></li>
+          <li><a href="#contact" class="hover:text-cyan-400 transition">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen flex items-center justify-center bg-gradient-to-br from-purple-700 via-purple-300 to-black relative">
+    <div class="text-center px-6">
+      <h2 class="text-5xl font-bold mb-4 animate-fadeIn">Hi, I'm <span class="text-yellow-300">Your Name</span></h2>
+      <p class="text-lg mb-8 text-gray-100 animate-fadeIn delay-200">I design & build stunning digital experiences</p>
+      <a href="#projects" class="bg-yellow-300 text-gray-900 px-8 py-3 rounded-full font-semibold shadow-lg hover:scale-105 transform transition">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 container mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center mb-10">About Me</h2>
+    <div class="max-w-3xl mx-auto bg-gray-800/50 backdrop-blur-lg rounded-2xl p-8 shadow-lg">
+      <p class="text-lg text-gray-300 leading-relaxed">
+        I’m a passionate web developer specializing in creating beautiful, responsive websites. With a focus on user experience, I combine creativity with functionality to craft modern digital products that leave an impression.
+      </p>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-gray-900">
+    <div class="container mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-14">My Projects</h2>
+      <div class="grid md:grid-cols-3 gap-10">
+
+        <div class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition bg-gray-800/50 backdrop-blur-lg">
+          <img src="https://via.placeholder.com/500x300" class="w-full" alt="Project 1">
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-2">Project One</h3>
+            <p class="text-gray-300">An amazing project that solves a problem beautifully.</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition bg-gray-800/50 backdrop-blur-lg">
+          <img src="https://via.placeholder.com/500x300" class="w-full" alt="Project 2">
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-2">Project Two</h3>
+            <p class="text-gray-300">Creative and functional design implemented with care.</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden shadow-lg hover:scale-105 transition bg-gray-800/50 backdrop-blur-lg">
+          <img src="https://via.placeholder.com/500x300" class="w-full" alt="Project 3">
+          <div class="p-6">
+            <h3 class="text-2xl font-semibold mb-2">Project Three</h3>
+            <p class="text-gray-300">A project that blends art and technology seamlessly.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 container mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold mb-8">Get in Touch</h2>
+    <p class="text-lg text-gray-300 mb-8">Let’s create something amazing together!</p>
+    <a href="mailto:youremail@example.com" class="bg-cyan-400 text-gray-900 px-8 py-3 rounded-full font-semibold shadow-lg hover:scale-105 transform transition">Contact Me</a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-center py-6 text-gray-400">
+    <p>&copy; 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+  <!-- Animations -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll(".animate-fadeIn").forEach((el, i) => {
+        el.style.opacity = 0;
+        el.style.transition = "opacity 1s ease " + (i * 0.2) + "s";
+        setTimeout(() => { el.style.opacity = 1; }, 100);
+      });
+    });
+  </script>
+
+</body>
+</html>
